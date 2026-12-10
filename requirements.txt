@@ -1,0 +1,14 @@
+# Core numerics, computer vision, and config
+numpy>=1.26.0
+opencv-python>=4.9.0
+PyYAML>=6.0.1
+scipy>=1.12.0
+
+# Deep learning / tracking (for Phase 2+ player & shuttle pipelines)
+torch>=2.3.0
+torchvision>=0.18.0
+ultralytics>=8.2.0
+
+# Plotting & inspection helpers
+matplotlib>=3.8.0
+tqdm>=4.66.0

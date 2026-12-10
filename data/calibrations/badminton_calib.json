@@ -1,0 +1,16 @@
+{
+  "video_name": "dataset_1.mp4",
+  "mode": "DOUBLES",
+  "allowed_modes": ["SINGLES", "DOUBLES"],
+  "player_count": 4,
+  "court_dims_m": {
+    "length": 13.4,
+    "width": 6.1,
+    "singles_width": 5.18,
+    "short_service_line_from_net": 1.98
+  },
+  "image_points_px": [],
+  "court_points_m": [],
+  "homography_px_to_m": [],
+  "homography_m_to_px": []
+}

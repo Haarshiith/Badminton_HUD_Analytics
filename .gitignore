@@ -1,0 +1,32 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Model weights (remove *.pt if you intentionally track small weights with Git LFS)
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Large media & generated outputs
+data/raw/
+data/outputs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

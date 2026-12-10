@@ -1,0 +1,20 @@
+{
+  "video_name": "dataset_1.mp4",
+  "mode": "DOUBLES",
+  "fps": 30.040397234835723,
+  "total_frames": 1079,
+  "distance_reset_policy": "per_game_set",
+  "rallies": [
+    {
+      "rally_id": 1,
+      "game_id": 1,
+      "start_frame": 32,
+      "end_frame": 1078,
+      "start_s": 1.065,
+      "end_s": 35.885,
+      "duration_s": 34.82,
+      "game_reset": true,
+      "notes": "single continuous rally"
+    }
+  ]
+}
