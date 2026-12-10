@@ -4,6 +4,16 @@ An automated computer vision and telemetry pipeline for recorded broadcast-style
 
 ---
 
+## Visual Preview
+
+### Court Calibration Check
+![Court Calibration Check](docs/assets/calib_check.png)
+
+### Final HUD Output
+![Final HUD Output](docs/assets/final_hud.png)
+
+---
+
 ## Key Features
 
 * **BWF Court Calibration (Homography):** Maps broadcast camera perspective onto standard BWF court dimensions ($13.4\text{ m} \times 6.1\text{ m}$ for doubles; $13.4\text{ m} \times 5.18\text{ m}$ for singles) using a 6-point planar homography.
